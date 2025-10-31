@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Venkatesh | Portfolio</title>
+
+    <style>
+        /* --- General Styling --- */
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background-color: #0d1117;
+            color: #f5f5f5;
+            scroll-behavior: smooth;
+        }
+
+        header {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(0, 0, 0, 0.85);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 50px;
+            z-index: 1000;
+            transition: background 0.3s ease;
+        }
+
+        header.scrolled {
+            background: #007bff;
+        }
+
+        .logo {
+            font-size: 1.5em;
+            font-weight: bold;
+            color: #00d4ff;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+
+        nav a:hover {
+            color: #00d4ff;
+        }
+
+        section {
+            padding: 100px 10%;
+            text-align: center;
+        }
+
+        /* --- Home Section --- */
+        #home {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            background: linear-gradient(135deg, #0066ff, #00d4ff);
+            color: white;
+        }
+
+        #home img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            border: 3px solid white;
+            margin-bottom: 20px;
+        }
+
+        #home h1 {
+            font-size: 2.5em;
+        }
+
+        #home p {
+            max-width: 600px;
+            margin-top: 10px;
+            font-size: 1.1em;
+        }
+
+        /* --- About Section --- */
+        #about {
+            background: #161b22;
+            border-radius: 15px;
+            margin: 40px auto;
+            padding: 60px;
+        }
+
+        #about h2 {
+            color: #00d4ff;
+        }
+
+        #about p {
+            max-width: 700px;
+            margin: 10px auto;
+            line-height: 1.8;
+            font-size: 1.1em;
+        }
+
+        /* --- Skills Section --- */
+        #skills {
+            background: #0d1117;
+        }
+
+        .skill-box {
+            display: inline-block;
+            background: #00d4ff;
+            color: #0d1117;
+            padding: 10px 20px;
+            margin: 10px;
+            border-radius: 20px;
+            font-weight: bold;
+            transition: transform 0.3s;
+        }
+
+        .skill-box:hover {
+            transform: scale(1.1);
+        }
+
+        /* --- Projects Section --- */
+        #projects {
+            background: #161b22;
+            padding-bottom: 60px;
+            border-radius: 15px;
+        }
+
+        .project {
+            background: #0d1117;
+            margin: 20px auto;
+            padding: 20px;
+            max-width: 600px;
+            border-radius: 12px;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+            transition: transform 0.3s;
+        }
+
+        .project:hover {
+            transform: translateY(-5px);
+        }
+
+        .project h3 {
+            color: #00d4ff;
+        }
+
+        /* --- Contact Section --- */
+        #contact {
+            background: linear-gradient(135deg, #00d4ff, #0066ff);
+            color: white;
+            padding-bottom: 60px;
+        }
+
+        .contact-info {
+            margin-top: 15px;
+            font-size: 1.1em;
+            line-height: 1.8;
+        }
+
+        footer {
+            background: #000;
+            color: #999;
+            text-align: center;
+            padding: 15px;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+
+<body>
+    <header id="header">
+        <div class="logo">Venkatesh</div>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section id="home">
+        <img src="https://via.placeholder.com/150" alt="Profile Photo">
+        <h1>Hi, I'm <span style="color:#ffe600;">Venkatesh S</span></h1>
+        <p>Frontend Developer | Java Enthusiast | Aspiring Software Engineer</p>
+    </section>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p>
+            I'm a pre-final year B.Tech IT student at New Prince Shri Bhavani College of Engineering and Technology.
+            I have strong skills in Java, React.js, and Web Development.
+            I’m passionate about building projects that combine creativity with functionality.
+        </p>
+        <p>
+            I’ve worked on projects like an AI-powered E-commerce website and an Agriculture Prediction system using
+            Machine Learning.
+            My goal is to join a top tech company like Zoho and grow as a full-stack developer.
+        </p>
+    </section>
+
+    <section id="skills">
+        <h2>My Skills</h2>
+        <div class="skill-box">HTML</div>
+        <div class="skill-box">CSS</div>
+        <div class="skill-box">JavaScript</div>
+        <div class="skill-box">React.js</div>
+        <div class="skill-box">Java</div>
+        <div class="skill-box">SQL</div>
+    </section>
+
+    <section id="projects">
+        <h2>Projects</h2>
+
+        <div class="project">
+            <h3>🌾 Agriculture Prediction System</h3>
+            <p>
+                Predicts the best crop to plant based on real-time inputs like rainfall, soil type, and humidity using
+                ML algorithms.
+            </p>
+        </div>
+
+        <div class="project">
+            <h3>🛒 AI E-commerce Frontend</h3>
+            <p>
+                A modern e-commerce site built with React.js featuring AI-based product recommendations and payment QR
+                integration.
+            </p>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <div class="contact-info">
+            📧 Email: <b>venkateshvenkat01012005@gmail.com</b><br>
+            🔗 LinkedIn: <a href="https://www.linkedin.com/in/venkateshs11" target="_blank"
+                style="color:white;">linkedin.com/in/venkateshs11</a><br>
+            💻 GitHub: <a href="https://github.com/venkateshS2005" target="_blank"
+                style="color:white;">github.com/venkateshS2005</a>
+        </div>
+    </section>
+
+    <footer>
+        © 2025 Venkatesh S | All Rights Reserved
+    </footer>
+
+    <script>
+        // Change navbar background on scroll
+        const header = document.getElementById("header");
+        window.addEventListener("scroll", () => {
+            if (window.scrollY > 50) {
+                header.classList.add("scrolled");
+            } else {
+                header.classList.remove("scrolled");
+            }
+        });
+    </script>
+</body>
+
+</html>
